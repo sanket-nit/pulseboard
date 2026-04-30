@@ -1,5 +1,8 @@
 import { Router } from "express";
+import { createWebsite } from "./website.controller";
 
-const websiteRouter = Router()
+const websiteRouter = Router();
 
-export default websiteRouter
+websiteRouter.post("/website", createWebsite);
+
+export default websiteRouter;
